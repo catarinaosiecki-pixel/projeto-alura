@@ -1,0 +1,33 @@
+body {
+    background-color: #00013f;
+    color: rgb(255, 255, 255);
+    font-family: "EB Garamond", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    margin: 0;
+}
+
+button {
+    background-color: #002679a9;
+    color: white;
+    font-family: "EB Garamond", serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
+
+main {
+    text-align: center;
+    max-width: 150%;
+}
+
+img {
+    max-width: 150%;
+}
